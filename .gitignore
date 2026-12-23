@@ -2,3 +2,4 @@ lab/
 output/
 __pycache__/
 *.key
+aws.json
